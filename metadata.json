@@ -1,0 +1,6 @@
+{
+  "name": "LuaPulse",
+  "description": "Fast YouTube and TikTok Lua & loadstring script extractor from comments, captions, and descriptions with a cyber-luxury theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LuaPulse</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_github_ci">GitHub CI</string>
+    <string name="intro_skip">Lewati</string>
+    <string name="intro_next">Lanjut</string>
+    <string name="intro_launch">Mulai LuaPulse</string>
+    <string name="scanner_title">LuaPulse Extractor</string>
+    <string name="scanner_subtitle">Deteksi script loadstring &amp; Lua dari komentar, deskripsi, dan bio YouTube / TikTok</string>
+    <string name="url_input_hint">Tempel link YouTube atau TikTok…</string>
+    <string name="action_paste">Tempel</string>
+    <string name="action_scan">Pindai</string>
+    <string name="action_paste_raw">Parse Teks Manual</string>
+    <string name="action_copy_code">Salin</string>
+    <string name="action_save_vault">Simpan</string>
+    <string name="action_fetch_raw">Ambil Raw</string>
+    <string name="action_open_browser">Buka Link</string>
+    <string name="action_replay_intro">Putar Intro</string>
+</resources>
